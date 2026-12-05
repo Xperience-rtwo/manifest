@@ -6,9 +6,6 @@
     <remote name="vanadium-lineage"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="lineage-24.0" />
-    <remote name="lineage"
-            fetch="https://github.com/LineageOS/"
-            revision="lineage-24.0" />
 
     <!-- Device -->
     <project name="sm8550/motorola/rtwo/xperience/android_device_motorola_rtwo.git" path="device/motorola/rtwo" remote="vanadium" />
@@ -18,7 +15,7 @@
     <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550.git" path="kernel/motorola/sm8550" remote="vanadium-lineage" clone-depth="1" />
 
     <!-- Hardware -->
-    <project name="android_hardware_motorola" path="hardware/motorola" remote="lineage" />
+    <project name="LineageOS/android_hardware_motorola" path="hardware/motorola" remote="lineage" />
 
     <!-- Vendor -->
     <project name="sm8550/motorola/rtwo/Trees/proprietary_vendor_motorola_rtwo.git" path="vendor/motorola/rtwo" remote="vanadium-lineage" />
