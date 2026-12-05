@@ -13,6 +13,7 @@
 
     <!-- Kernel -->
     <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550.git" path="kernel/motorola/sm8550" remote="vanadium-lineage" clone-depth="1" />
+    <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550-modules.git" path="kernel/motorola/sm8550-modules" remote="vanadium-lineage" clone-depth="1" />
 
     <!-- Hardware -->
     <project name="LineageOS/android_hardware_motorola" path="hardware/motorola" remote="lineage" />
