@@ -13,6 +13,6 @@ repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags --optimiz
 
 ```bash
 source build/envsetup.sh
-breakfast rtwo
+lunch xperience_rtwo-cp2a-userdebug
 mka bacon
 ```
