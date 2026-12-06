@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
-    <remote name="vanadium"
-            fetch="https://gitlab.com/vanadium-oss/"
+    <remote name="xperience-rtwo"
+            fetch="https://github.com/Xperience-rtwo/"
             revision="xpe-21.0" />
     <remote name="vanadium-lineage"
             fetch="https://gitlab.com/vanadium-oss/"
             revision="lineage-24.0" />
 
     <!-- Device -->
-    <project name="sm8550/motorola/rtwo/xperience/android_device_motorola_rtwo.git" path="device/motorola/rtwo" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_device_motorola_rtwo-kernel.git" path="device/motorola/rtwo-kernel" remote="vanadium" />
+    <project name="android_device_motorola_rtwo" path="device/motorola/rtwo" remote="xperience-rtwo" />
+    <project name="android_device_motorola_rtwo-kernel" path="device/motorola/rtwo-kernel" remote="xperience-rtwo" />
 
     <!-- Dolby -->
-    <project name="sm8550/motorola/rtwo/xperience/android_hardware_dolby.git" path="hardware/dolby" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_packages_apps_LunarisDolby.git" path="packages/apps/LunarisDolby" remote="vanadium" />
+    <project name="android_hardware_dolby" path="hardware/dolby" remote="xperience-rtwo" />
+    <project name="android_packages_apps_LunarisDolby" path="packages/apps/LunarisDolby" remote="xperience-rtwo" />
 
     <!-- Sandbox -->
     <remove-project name="android_device_xperience_sepolicy" />
     <remove-project name="platform_frameworks_base" />
     <remove-project name="android_packages_apps_Launcher3" />
     <remove-project name="android_vendor_xperience" />
-    <project name="sm8550/motorola/rtwo/xperience/android_device_xperience_sepolicy.git" path="device/xperience/sepolicy" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/platform_frameworks_base.git" path="frameworks/base" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_packages_apps_Launcher3.git" path="packages/apps/Launcher3" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_packages_apps_Sandbox.git" path="packages/apps/Sandbox" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_vendor_addons.git" path="vendor/addons" remote="vanadium" />
-    <project name="sm8550/motorola/rtwo/xperience/android_vendor_xperience.git" path="vendor/xperience" remote="vanadium" />
+    <project name="android_device_xperience_sepolicy" path="device/xperience/sepolicy" remote="xperience-rtwo" />
+    <project name="platform_frameworks_base" path="frameworks/base" remote="xperience-rtwo" />
+    <project name="android_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="xperience-rtwo" />
+    <project name="android_packages_apps_Sandbox" path="packages/apps/Sandbox" remote="xperience-rtwo" />
+    <project name="android_vendor_addons" path="vendor/addons" remote="xperience-rtwo" />
+    <project name="android_vendor_xperience" path="vendor/xperience" remote="xperience-rtwo" />
 
     <!-- Kernel -->
     <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550.git" path="kernel/motorola/sm8550" remote="vanadium-lineage" clone-depth="1" />

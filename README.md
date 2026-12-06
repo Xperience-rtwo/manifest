@@ -5,7 +5,7 @@
 ```bash
 repo init -u https://github.com/TheXPerienceProject/Manifest -b xpe-21.0 --git-lfs
 rm -rf .repo/local_manifests
-git clone https://gitlab.com/vanadium-oss/sm8550/motorola/rtwo/xperience/manifest.git -b xpe-21.0 .repo/local_manifests
+git clone https://github.com/Xperience-rtwo/manifest.git -b xpe-21.0 .repo/local_manifests
 repo sync -c -j$(nproc --all) --force-sync --no-clone-bundle --no-tags --optimized-fetch --prune
 ```
 
