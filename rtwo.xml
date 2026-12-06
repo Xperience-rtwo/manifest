@@ -11,6 +11,10 @@
     <project name="sm8550/motorola/rtwo/xperience/android_device_motorola_rtwo.git" path="device/motorola/rtwo" remote="vanadium" />
     <project name="sm8550/motorola/rtwo/xperience/android_device_motorola_rtwo-kernel.git" path="device/motorola/rtwo-kernel" remote="vanadium" />
 
+    <!-- Dolby -->
+    <project name="sm8550/motorola/rtwo/xperience/android_hardware_dolby.git" path="hardware/dolby" remote="vanadium" />
+    <project name="sm8550/motorola/rtwo/xperience/android_packages_apps_LunarisDolby.git" path="packages/apps/LunarisDolby" remote="vanadium" />
+
     <!-- Kernel -->
     <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550.git" path="kernel/motorola/sm8550" remote="vanadium-lineage" clone-depth="1" />
     <project name="sm8550/motorola/rtwo/Trees/android_kernel_motorola_sm8550-modules.git" path="kernel/motorola/sm8550-modules" remote="vanadium-lineage" clone-depth="1" />
